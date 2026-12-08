@@ -72,40 +72,72 @@ Factory is an agent-native software development platform whose Droids act as aut
 
 Everything profiled for Factory is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/factory-ai/](https://apis.io/providers/factory-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (16)
 
 - [Factory Droid SDK (TypeScript)](https://apis.io/apis/factory-ai/droid-sdk/) — TypeScript SDK for building, invoking, and orchestrating Droids. Public source on GitHub at Factory-AI/droid-sdk-typescript.
 - [Factory Droid CLI](https://apis.io/apis/factory-ai/droid-cli/) — Terminal-based interface for running Droids interactively or via Droid Exec for non-interactive CI/CD workflows. Installed via curl install script from…
 - [Factory Droid GitHub Action](https://apis.io/apis/factory-ai/droid-action/) — Official GitHub Action for invoking Droids inside CI pipelines for automated code review, PR generation, and other agentic tasks.
+- [Factory Authentication API](https://apis.io/apis/factory-ai/factory-ai-authentication-api/) — The Authentication API from Factory, for authentication.
+- [Factory Automations API](https://apis.io/apis/factory-ai/factory-ai-automations-api/) — The Automations API from Factory, for automations.
+- [Factory Computers API](https://apis.io/apis/factory-ai/factory-ai-computers-api/) — The Computers API from Factory, for computers.
+- [Factory Droid API](https://apis.io/apis/factory-ai/factory-ai-droid-api/) — The Droid API from Factory, for droid.
+- [Factory Environments API](https://apis.io/apis/factory-ai/factory-ai-environments-api/) — The Environments API from Factory, for environments.
+- [Factory Health API](https://apis.io/apis/factory-ai/factory-ai-health-api/) — The Health API from Factory, for health.
+- [Factory Integrations API](https://apis.io/apis/factory-ai/factory-ai-integrations-api/) — The Integrations API from Factory, for integrations.
+- [Factory Machine Templates API](https://apis.io/apis/factory-ai/factory-ai-machine-templates-api/) — The Machine Templates API from Factory, for machine templates.
+- [Factory Organization API](https://apis.io/apis/factory-ai/factory-ai-organization-api/) — The Organization API from Factory, for organization.
+- [Factory Readiness Reports API](https://apis.io/apis/factory-ai/factory-ai-readiness-reports-api/) — The Readiness Reports API from Factory, for readiness reports.
+- [Factory Service Accounts API](https://apis.io/apis/factory-ai/factory-ai-service-accounts-api/) — The Service Accounts API from Factory, for service accounts.
+- [Factory Sessions API](https://apis.io/apis/factory-ai/factory-ai-sessions-api/) — The Sessions API from Factory, for sessions.
+- [Factory Wiki API](https://apis.io/apis/factory-ai/factory-ai-wiki-api/) — The Wiki API from Factory, for wiki.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (2)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Factory Agentic Access](https://apis.io/agentic-access/factory-ai/factory-ai-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Factory Ai Context](https://apis.io/jsonld/factory-ai/factory-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Factory API Rules](https://apis.io/rules/factory-ai/factory-ai-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Factory Ai Domain Security](https://apis.io/security/factory-ai/factory-ai-domain-security/)
-- [Factory Ai Trust Center](https://apis.io/security/factory-ai/factory-ai-trust-center/)
+- [Factory Authentication](https://apis.io/security/factory-ai/factory-ai-authentication/)
+- [Factory Domain Security](https://apis.io/security/factory-ai/factory-ai-domain-security/)
+- [Factory Trust Center](https://apis.io/security/factory-ai/factory-ai-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Factory Ai Plans Pricing](https://apis.io/plans/factory-ai/factory-ai-plans-pricing/)
+- [Factory Plans Pricing](https://apis.io/plans/factory-ai/factory-ai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Factory Ai Rate Limits](https://apis.io/rate-limits/factory-ai/factory-ai-rate-limits/)
+- [Factory Rate Limits](https://apis.io/rate-limits/factory-ai/factory-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Factory Ai Finops](https://apis.io/finops/factory-ai/factory-ai-finops/)
+- [Factory Finops](https://apis.io/finops/factory-ai/factory-ai-finops/)
 
 ## Where to find this API
 
@@ -113,26 +145,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://factory.ai)
 - [Documentation](https://docs.factory.ai/)
+- [Getting started](https://docs.factory.com/factory-app/quickstart)
+- [API reference](https://docs.factory.com/llms.txt)
 - [Pricing](https://factory.ai/pricing)
 - [Blog](https://factory.ai/news)
+- [Security](https://factory.com/security)
+- [Compliance](https://factory.com/security)
 - [Terms of service](https://factory.ai/terms)
 - [Privacy policy](https://factory.ai/privacy)
 - [GitHub](https://github.com/Factory-AI)
+- [Status](https://status.factory.ai/)
 
 ## API Evangelist rating
 
-**Kin Score 25.3** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 26.0** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 60.7 |
-| Contract quality | 6.5 |
+| Contract quality | 7.8 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 57.9 |
+| Access clarity | 61.7 |
 
-**Agent readiness 1.9** — human-only
+**Agent readiness 1.8** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -155,8 +192,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/factory-ai/](https://apis.io/providers/factory-ai/).
 
