@@ -101,6 +101,37 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Factory Agentic Access](https://apis.io/agentic-access/factory-ai/factory-ai-agentic-access/)
 
+#### JSON Schema (57)
+
+The data models the API reads and writes.
+
+- [BulkCreateComputers201ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-bulk-create-computers201-response-body/)
+- [CreateAutomationRequestBody](https://apis.io/schemas/factory-ai/factory-ai-create-automation-request-body/)
+- [CreateAutomation201ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-create-automation201-response-body/)
+- [CreateComputer200ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-create-computer200-response-body/)
+- [CreateComputer201ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-create-computer201-response-body/)
+- [CreateEnvironmentRequestBody](https://apis.io/schemas/factory-ai/factory-ai-create-environment-request-body/)
+- [CreateMachineTemplateRequestBody](https://apis.io/schemas/factory-ai/factory-ai-create-machine-template-request-body/)
+- [CreateMachineTemplate201ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-create-machine-template201-response-body/)
+- [CreateServiceAccount201ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-create-service-account201-response-body/)
+- [CreateWikiRunRequestBody](https://apis.io/schemas/factory-ai/factory-ai-create-wiki-run-request-body/)
+- [CreateWikiVideoUploadUrlRequestBody](https://apis.io/schemas/factory-ai/factory-ai-create-wiki-video-upload-url-request-body/)
+- [CreateWikiVideoUploadUrl200ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-create-wiki-video-upload-url200-response-body/)
+- [ExecuteDroidTurnRequestBody](https://apis.io/schemas/factory-ai/factory-ai-execute-droid-turn-request-body/)
+- [ExecuteDroidTurn202ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-execute-droid-turn202-response-body/)
+- [GetAutomation200ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-get-automation200-response-body/)
+- [GetBillingTokenLimits200ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-get-billing-token-limits200-response-body/)
+- [GetComputerByName200ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-get-computer-by-name200-response-body/)
+- [GetComputer200ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-get-computer200-response-body/)
+- [GetEnvironment200ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-get-environment200-response-body/)
+- [GetHealth200ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-get-health200-response-body/)
+- [GetMachineTemplate200ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-get-machine-template200-response-body/)
+- [GetMessage200ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-get-message200-response-body/)
+- [GetMessages200ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-get-messages200-response-body/)
+- [GetReadinessReport200ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-get-readiness-report200-response-body/)
+- [GetSession200ResponseBody](https://apis.io/schemas/factory-ai/factory-ai-get-session200-response-body/)
+- …and 32 more published on APIs.io
+
 #### JSON-LD (1)
 
 Linked-data contexts for the provider's vocabulary.
